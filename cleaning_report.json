@@ -1,0 +1,48 @@
+{
+  "input": {
+    "official": {
+      "events": 43,
+      "targets": 49
+    },
+    "academic": {
+      "events": 500,
+      "targets": 626
+    },
+    "personal": {
+      "events": 150,
+      "targets": 150
+    },
+    "extracurricular": {
+      "events": 150,
+      "targets": 150
+    }
+  },
+  "removed": {},
+  "warnings": {},
+  "justified_missing": {
+    "subject_id lipsă (evenimente fără disciplină)": 343,
+    "period_id lipsă (evenimente care nu marchează o perioadă)": 810
+  },
+  "output": {
+    "events": 843,
+    "targets": 975,
+    "removed_total": 0,
+    "by_category": {
+      "proiect": 250,
+      "extracurricular": 150,
+      "personal": 150,
+      "examen": 127,
+      "test": 125,
+      "vacanta": 18,
+      "sesiune": 12,
+      "administrativ": 11
+    },
+    "by_source": {
+      "teacher": 500,
+      "student": 300,
+      "official": 43
+    },
+    "synthetic": 800,
+    "official": 43
+  }
+}

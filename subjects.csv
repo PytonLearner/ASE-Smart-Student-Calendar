@@ -1,0 +1,114 @@
+subject_id,name,cohort_id,semester,assessment_type
+SUB_CE_1_1_01,Microeconomie,CE_1,1,examen
+SUB_CE_1_1_02,Algebră liniară,CE_1,1,examen
+SUB_CE_1_1_03,Statistică,CE_1,1,examen
+SUB_CE_1_1_04,Programare,CE_1,1,examen
+SUB_CE_1_2_01,Macroeconomie,CE_1,2,examen
+SUB_CE_1_2_02,Analiză matematică,CE_1,2,examen
+SUB_CE_1_2_03,Probabilități,CE_1,2,examen
+SUB_CE_1_2_04,Contabilitate,CE_1,2,examen
+SUB_CE_2_1_01,Cibernetică economică,CE_2,1,examen
+SUB_CE_2_1_02,Econometrie,CE_2,1,examen
+SUB_CE_2_1_03,Cercetări operaționale,CE_2,1,examen
+SUB_CE_2_1_04,Baze de date,CE_2,1,examen
+SUB_CE_2_2_01,Teoria jocurilor,CE_2,2,examen
+SUB_CE_2_2_02,Optimizare,CE_2,2,examen
+SUB_CE_2_2_03,Modelare economică,CE_2,2,examen
+SUB_CE_2_2_04,Finanțe,CE_2,2,examen
+SUB_CE_3_1_01,Sisteme dinamice,CE_3,1,examen
+SUB_CE_3_1_02,Simulare economică,CE_3,1,examen
+SUB_CE_3_1_03,Analiza riscului,CE_3,1,examen
+SUB_CE_3_1_04,Data mining,CE_3,1,examen
+SUB_CE_3_2_01,Modelare decizională,CE_3,2,examen
+SUB_CE_3_2_02,Inteligență artificială,CE_3,2,examen
+SUB_CE_3_2_03,Prognoză economică,CE_3,2,examen
+SUB_CE_3_2_04,Economie computațională,CE_3,2,examen
+SUB_IE_1_1_01,Programarea calculatoarelor,IE_1,1,examen
+SUB_IE_1_1_02,Microeconomie,IE_1,1,examen
+SUB_IE_1_1_03,Algebră liniară,IE_1,1,examen
+SUB_IE_1_1_04,Statistică,IE_1,1,examen
+SUB_IE_1_2_01,Structuri de date,IE_1,2,examen
+SUB_IE_1_2_02,Macroeconomie,IE_1,2,examen
+SUB_IE_1_2_03,Analiză matematică,IE_1,2,examen
+SUB_IE_1_2_04,Contabilitate,IE_1,2,examen
+SUB_IE_2_1_01,Programare orientată pe obiecte,IE_2,1,examen
+SUB_IE_2_1_02,Baze de date,IE_2,1,examen
+SUB_IE_2_1_03,Probabilități,IE_2,1,examen
+SUB_IE_2_1_04,Econometrie,IE_2,1,examen
+SUB_IE_2_2_01,Programare web,IE_2,2,examen
+SUB_IE_2_2_02,Sisteme de operare,IE_2,2,examen
+SUB_IE_2_2_03,Rețele de calculatoare,IE_2,2,examen
+SUB_IE_2_2_04,Cercetări operaționale,IE_2,2,examen
+SUB_IE_3_1_01,Inteligență artificială,IE_3,1,examen
+SUB_IE_3_1_02,Inginerie software,IE_3,1,examen
+SUB_IE_3_1_03,Sisteme informatice,IE_3,1,examen
+SUB_IE_3_1_04,Programare avansată,IE_3,1,examen
+SUB_IE_3_2_01,Data mining,IE_3,2,examen
+SUB_IE_3_2_02,Securitate informatică,IE_3,2,examen
+SUB_IE_3_2_03,Aplicații mobile,IE_3,2,examen
+SUB_IE_3_2_04,Proiect software,IE_3,2,verificare
+SUB_IEE_1_1_01,Computer Programming,IEE_1,1,examen
+SUB_IEE_1_1_02,Microeconomics,IEE_1,1,examen
+SUB_IEE_1_1_03,Linear Algebra,IEE_1,1,examen
+SUB_IEE_1_1_04,Statistics,IEE_1,1,examen
+SUB_IEE_1_2_01,Data Structures,IEE_1,2,examen
+SUB_IEE_1_2_02,Macroeconomics,IEE_1,2,examen
+SUB_IEE_1_2_03,Mathematical Analysis,IEE_1,2,examen
+SUB_IEE_1_2_04,Accounting,IEE_1,2,examen
+SUB_IEE_2_1_01,Object-Oriented Programming,IEE_2,1,examen
+SUB_IEE_2_1_02,Databases,IEE_2,1,examen
+SUB_IEE_2_1_03,Probability Theory,IEE_2,1,examen
+SUB_IEE_2_1_04,Econometrics,IEE_2,1,examen
+SUB_IEE_2_2_01,Web Programming,IEE_2,2,examen
+SUB_IEE_2_2_02,Operating Systems,IEE_2,2,examen
+SUB_IEE_2_2_03,Computer Networks,IEE_2,2,examen
+SUB_IEE_2_2_04,Operations Research,IEE_2,2,examen
+SUB_IEE_3_1_01,Artificial Intelligence,IEE_3,1,examen
+SUB_IEE_3_1_02,Software Engineering,IEE_3,1,examen
+SUB_IEE_3_1_03,Information Systems,IEE_3,1,examen
+SUB_IEE_3_1_04,Advanced Programming,IEE_3,1,examen
+SUB_IEE_3_2_01,Data Mining,IEE_3,2,examen
+SUB_IEE_3_2_02,Information Security,IEE_3,2,examen
+SUB_IEE_3_2_03,Mobile Applications,IEE_3,2,examen
+SUB_IEE_3_2_04,Software Project,IEE_3,2,verificare
+SUB_SDS_1_1_01,Statistică,SDS_1,1,examen
+SUB_SDS_1_1_02,Algebră liniară,SDS_1,1,examen
+SUB_SDS_1_1_03,Economie,SDS_1,1,examen
+SUB_SDS_1_1_04,Programare,SDS_1,1,examen
+SUB_SDS_1_2_01,Probabilități,SDS_1,2,examen
+SUB_SDS_1_2_02,Analiză matematică,SDS_1,2,examen
+SUB_SDS_1_2_03,Contabilitate,SDS_1,2,examen
+SUB_SDS_1_2_04,Statistică matematică,SDS_1,2,examen
+SUB_SDS_2_1_01,Statistică inferențială,SDS_2,1,examen
+SUB_SDS_2_1_02,Econometrie,SDS_2,1,examen
+SUB_SDS_2_1_03,Baze de date,SDS_2,1,examen
+SUB_SDS_2_1_04,Analiza datelor,SDS_2,1,examen
+SUB_SDS_2_2_01,Analiză multidimensională,SDS_2,2,examen
+SUB_SDS_2_2_02,Serii de timp,SDS_2,2,examen
+SUB_SDS_2_2_03,Vizualizarea datelor,SDS_2,2,examen
+SUB_SDS_2_2_04,Data mining,SDS_2,2,examen
+SUB_SPE_3_1_01,Prognoză economică,SPE_3,1,examen
+SUB_SPE_3_1_02,Statistică multivariată,SPE_3,1,examen
+SUB_SPE_3_1_03,Econometrie,SPE_3,1,examen
+SUB_SPE_3_1_04,Analiza seriilor de timp,SPE_3,1,examen
+SUB_SPE_3_2_01,Statistică economică,SPE_3,2,examen
+SUB_SPE_3_2_02,Analiza riscului,SPE_3,2,examen
+SUB_SPE_3_2_03,Metode de previziune,SPE_3,2,examen
+SUB_SPE_3_2_04,Modelare statistică,SPE_3,2,examen
+SUB_IA_1_1_01,Economie,IA_1,1,examen
+SUB_IA_1_1_02,Matematici fundamentale pentru IA I,IA_1,1,examen
+SUB_IA_1_1_03,Statistică,IA_1,1,examen
+SUB_IA_1_1_04,Fundamentele Inteligenței Artificiale,IA_1,1,examen
+SUB_IA_1_1_05,Cercetări operaționale pentru IA,IA_1,1,examen
+SUB_IA_1_1_06,Programarea calculatoarelor,IA_1,1,examen
+SUB_IA_1_1_07,Bazele contabilității,IA_1,1,examen
+SUB_IA_1_1_08,Limba străină,IA_1,1,verificare
+SUB_IA_1_1_09,Educație fizică și sport,IA_1,1,verificare
+SUB_IA_1_2_01,Matematici fundamentale pentru IA II,IA_1,2,examen
+SUB_IA_1_2_02,Statistică inferențială,IA_1,2,examen
+SUB_IA_1_2_03,Structuri de date și algoritmi,IA_1,2,examen
+SUB_IA_1_2_04,Aplicații ale inteligenței artificiale,IA_1,2,examen
+SUB_IA_1_2_05,Cibernetica Inteligenței Artificiale în Economie,IA_1,2,examen
+SUB_IA_1_2_06,Management,IA_1,2,examen
+SUB_IA_1_2_07,Finanțe,IA_1,2,examen
+SUB_IA_1_2_08,Educație fizică și sport,IA_1,2,verificare

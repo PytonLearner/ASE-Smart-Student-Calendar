@@ -1,0 +1,40 @@
+table,variable,description,type,unit,allowed_values,source,collected_or_generated
+events,event_id,Identificator unic al evenimentului,String,-,OFF_/ACA_/PER_/EXT_ + 4 cifre,toate,2026-12-01
+events,title,Titlul evenimentului,String,-,"text liber, cu diacritice",toate,2026-12-01
+events,description,Descrierea evenimentului,String,-,"text liber, cu diacritice",toate,2026-12-01
+events,category,Categoria reală (variabila y la SV),String,-,"test, examen, proiect, administrativ, vacanta, sesiune, personal, extracurricular",toate,2026-12-01
+events,subject_id,"Disciplina asociată, dacă este cazul",String,-,subjects.subject_id sau gol,academic,2026-12-01
+events,date,"Data unică a evenimentului (fără ore, fără durate)",Date,zi,YYYY-MM-DD,toate,2026-12-01
+events,source,Tipul sursei,String,-,"official, teacher, student",toate,2026-12-01
+events,created_by,Utilizatorul care a creat evenimentul,String,-,"TE_NNNN, ST_NNNN, ADMIN",toate,2026-12-01
+events,is_synthetic,Înregistrare sintetică sau oficială,Boolean,-,"True, False",toate,2026-12-01
+events,period_id,Leagă începutul și sfârșitul unei perioade,String,-,PR_COD sau gol,HS ASE nr. 90/24.06.2026 - Graficul activităților 2026-2027,2026-12-01
+events,boundary,Marchează începutul sau sfârșitul perioadei,String,-,"start, end, gol",HS ASE nr. 90/24.06.2026 - Graficul activităților 2026-2027,2026-12-01
+events,template_id,"Familia de șabloane textuale (anti data leakage, NU e variabilă de intrare)",String,-,TMP_CATEGORIE_NR sau gol,sintetic,2026-12-01
+events,source_ref,Documentul oficial de proveniență,String,-,text sau gol,HS ASE nr. 90/24.06.2026 - Graficul activităților 2026-2027,2026-12-01
+event_targets,event_id,Evenimentul,String,-,events.event_id,toate,2026-12-01
+event_targets,target_type,Tipul destinatarului,String,-,"all, specialization, year, cohort, series, group, student",toate,2026-12-01
+event_targets,target_id,Identificatorul destinatarului,String,-,"CSIE, COD, Y1-Y3, COD_AN, SR_..., GR_..., ST_NNNN",toate,2026-12-01
+specializations,specialization_id,Codul intern al specializării,String,-,"CE, IE, IEE, SDS, SPE, IA",oferta educațională ASE,2026-12-01
+specializations,name,Denumirea specializării,String,-,text,oferta educațională ASE,2026-12-01
+cohorts,cohort_id,Combinația specializare-an,String,-,"COD_AN, ex. IA_1","sintetic (generator propriu, seed 42)",2026-12-01
+cohorts,year,Anul de studiu,Integer,an,"1, 2, 3","sintetic (generator propriu, seed 42)",2026-12-01
+series,series_id,Seria (sintetică),String,-,SR_COD_AN_SERIE,"sintetic (generator propriu, seed 42)",2026-12-01
+groups,group_id,Grupa (sintetică),String,-,GR_COD_AN_SERIE_NR,"sintetic (generator propriu, seed 42)",2026-12-01
+students,student_id,Profil sintetic de student (fără date personale),String,-,ST_NNNN,"sintetic (generator propriu, seed 42)",2026-12-01
+teachers,teacher_id,Profil sintetic de cadru didactic,String,-,TE_NNNN,"sintetic (generator propriu, seed 42)",2026-12-01
+subjects,subject_id,Disciplina,String,-,SUB_COD_AN_SEM_NR,catalog de simulare / HS 141/2025 (IA),2026-12-01
+subjects,semester,Semestrul,Integer,semestru,"1, 2",catalog de simulare,2026-12-01
+subjects,assessment_type,Forma de evaluare finală,String,-,"examen, verificare",decizie de simulare,2026-12-01
+classification_dataset,split_group,Familia folosită la împărțirea train/test,String,-,"template_id, period_id sau event_id",derivat,2026-12-01
+classification_dataset,split,Setul din care face parte exemplul,String,-,"train, test",derivat,2026-12-01
+clustering_dataset,student_id,Studentul (NU e variabilă de clusterizare),String,-,ST_NNNN,derivat,2026-12-01
+clustering_dataset,week_id,Data zilei de luni a săptămânii (NU e variabilă de clusterizare),Date,săptămână,YYYY-MM-DD,derivat,2026-12-01
+clustering_dataset,n_exams,Examene în săptămână,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_tests,Teste în săptămână,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_projects,Termene de proiect în săptămână,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_admin,Termene administrative în săptămână,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_extracurricular,Activități extracurriculare,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_personal,Activități personale,Integer,evenimente,>= 0,derivat,2026-12-01
+clustering_dataset,n_days_with_events,Zile cu cel puțin o sarcină,Integer,zile,0-7,derivat,2026-12-01
+clustering_dataset,max_events_per_day,Numărul maxim de sarcini într-o zi,Integer,evenimente,>= 0,derivat,2026-12-01

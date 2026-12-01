@@ -1,0 +1,9 @@
+category,precision,recall,f1-score,support
+test,0.0,0.0,0.0,32.0
+examen,0.0,0.0,0.0,19.0
+proiect,0.315,1.0,0.479,62.0
+administrativ,0.0,0.0,0.0,2.0
+vacanta,0.0,0.0,0.0,4.0
+sesiune,0.0,0.0,0.0,2.0
+personal,0.0,0.0,0.0,38.0
+extracurricular,0.0,0.0,0.0,38.0

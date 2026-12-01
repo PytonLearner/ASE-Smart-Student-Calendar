@@ -1,0 +1,6 @@
+method,accuracy,precision_macro,recall_macro
+Baseline (majoritară),0.3147,0.0393,0.125
+Reguli RI,0.9695,0.9803,0.9803
+Naive Bayes,0.5178,0.6619,0.6896
+k-NN,0.5482,0.6356,0.7056
+Decision Tree,0.4873,0.6719,0.5764

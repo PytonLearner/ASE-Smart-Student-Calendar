@@ -1,0 +1,844 @@
+event_id,title,description,category,source,split_group,split
+EXT_0008,Acțiune de voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+OFF_0001,Început: Săptămâna bobocului,Începe săptămâna bobocului pentru toți anii de studiu. Perioada se încheie pe 24.09.2026.,administrativ,official,PR_FRESHMAN_WEEK,train
+PER_0024,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+PER_0065,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+EXT_0069,Webinar inteligență artificială,"Webinar gratuit despre inteligență artificială, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+EXT_0071,Webinar robotică,Sesiune online cu un specialist în robotică.,extracurricular,student,TMP_EXT_08,train
+OFF_0002,Sfârșit: Săptămâna bobocului,Ultima zi din săptămâna bobocului pentru toți anii de studiu. Perioada a început pe 21.09.2026.,administrativ,official,PR_FRESHMAN_WEEK,train
+OFF_0003,Festivitatea de deschidere,"Festivitatea de deschidere pentru toți anii de studiu, conform graficului activităților ASE.",administrativ,official,PR_OPENING,train
+PER_0006,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+PER_0071,Ieșire cu prietenii,"Cină în oraș cu Irina, rezervare făcută.",personal,student,TMP_PER_07,train
+EXT_0045,Atelier practic de securitate cibernetică,"Workshop practic despre securitate cibernetică, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+PER_0051,Programare la service auto,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+ACA_0015,Lucrare scrisă la Econometrie,"Lucrare scrisă din capitolele 3-5, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0083,Test grilă PT,"Testul grilă se dă la seminar, din cursurile 2-6.",test,teacher,TMP_TEST_05,train
+ACA_0156,Livrare raport Computer Programming,"Livrarea raportului de proiect, aproximativ 14 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0312,Predarea aplicației la Analiza datelor,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+OFF_0004,"Început: Activitate didactică (semestrul I, partea 1)","Începe activitate didactică (semestrul I, partea 1) pentru toți anii de studiu. Perioada se încheie pe 19.12.2026.",administrativ,official,PR_TEACH_S1_A,train
+PER_0102,Antrenament sală,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0350,Statistică multivariată: etapa 2 a proiectului,Se încarcă livrabilul pentru etapa 2; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+PER_0121,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0257,Predarea aplicației la Sisteme informatice,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+ACA_0303,Etapa 2 proiect AR,Se încarcă livrabilul pentru etapa 2; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0368,Predare aplicație Statistică,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0090,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+EXT_0115,Întâlnire club securitate cibernetică,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+PER_0062,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+PER_0090,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+ACA_0122,Mini-test la Cibernetică economică,Mini-test din exercițiile rezolvate la ultimele 2 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0244,Cod sursă Computer Programming,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0260,Raport proiect BD,"Livrarea raportului de proiect, aproximativ 14 pagini.",proiect,teacher,TMP_PROJ_03,test
+PER_0023,Ziua lui Elena,"Petrecere de ziua lui Elena, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+ACA_0025,Verificare pe parcurs LS,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0227,Cod sursă Sisteme dinamice,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0229,Etapa 3 proiect PC,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+EXT_0136,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+EXT_0034,Conferința de securitate cibernetică,Prezentări și discuții despre securitate cibernetică.,extracurricular,student,TMP_EXT_03,train
+ACA_0068,Parțial BD,Parțial cu subiecte din cursurile 4-8.,test,teacher,TMP_TEST_01,train
+ACA_0212,Prezentarea lucrării la Programare orientată pe obiecte,"Prezentarea lucrării în fața grupei, maximum 11 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0317,Predarea aplicației la Econometrics,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0012,Întâlnire club analiza datelor,Discuție la club despre analiza datelor.,extracurricular,student,TMP_EXT_07,train
+ACA_0033,Lucrare scrisă la Econometrie,"Lucrare scrisă din capitolele 2-5, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0253,Cod sursă Econometrie,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0044,Probă practică SM,Probă practică la laborator: rezolvați 5 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0119,Verificare pe parcurs Microeconomie,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0188,Livrare raport Economie,"Livrarea raportului de proiect, aproximativ 17 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0335,Object-Oriented Programming: etapa 3 a proiectului,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+PER_0001,Antrenament sală,Alergare de 9 km în parc.,personal,student,TMP_PER_04,train
+ACA_0028,Lucrare scrisă la Computer Programming,"Lucrare scrisă din capitolele 3-7, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0099,Test grilă CO,"Test grilă pe platforma de e-learning, 3 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0171,Software Engineering: etapa 1 a proiectului,Termen pentru livrabilul etapei 1 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0008,Parțial la Programare,Parțialul acoperă primele 2 capitole din curs.,test,teacher,TMP_TEST_01,train
+ACA_0299,Demonstrație proiect Sisteme informatice,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+EXT_0044,Sesiune online design de produs,Sesiune online cu un specialist în design de produs.,extracurricular,student,TMP_EXT_08,train
+PER_0068,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+PER_0134,Plată chirie,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+ACA_0022,Test seminar CP,"Testul de seminar intră în nota pe parcurs, capitolele 3-5.",test,teacher,TMP_TEST_08,train
+ACA_0132,Programarea calculatoarelor: etapa 2 a proiectului,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+EXT_0110,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+PER_0076,Ziua lui Ioana,Nu uita să îl suni pe Ioana de ziua lui.,personal,student,TMP_PER_01,train
+ACA_0004,Test grilă SE,"Test grilă pe platforma de e-learning, 4 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0086,Evaluare la laborator - Artificial Intelligence,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 20% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0140,Demonstrație proiect Bazele contabilității,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0243,Raport proiect COIA,"Livrarea raportului de proiect, aproximativ 19 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0313,Demo final Economie,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0001,Verificare pe parcurs - Econometrie,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0095,Test Statistică,"Test grilă pe platforma de e-learning, 4 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0265,Predarea aplicației la Software Engineering,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0113,Evaluare intermediară Databases,Evaluarea intermediară verifică noțiunile din primele 5 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0175,Demonstrație proiect Statistics,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+PER_0010,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0103,Statistică: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 5 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0185,Prezentarea lucrării la Linear Algebra,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0216,Temă de casă SI,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0143,Livrare raport Databases,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0320,Documentația tehnică - Probability Theory,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+EXT_0035,Acțiune de voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+ACA_0222,Documentația tehnică - Prognoză economică,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0340,Prezentare lucrare SE,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0342,Documentație proiect PE,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+PER_0114,Aniversare Maria,Nu uita să îl suni pe Maria de ziua lui.,personal,student,TMP_PER_01,train
+ACA_0016,Test seminar MFIA I,"Test din exercițiile lucrate la seminar, 4 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0091,Lucrare scrisă MFIA I,"Lucrare scrisă din capitolele 4-6, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0242,Tema 2 la Probabilități,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+ACA_0327,Documentația tehnică - Databases,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0295,Livrare raport Programarea calculatoarelor,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+EXT_0004,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+EXT_0015,Conferință studențească,Conferință cu invitați din industrie despre analiza datelor.,extracurricular,student,TMP_EXT_03,train
+PER_0002,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0085,Test grilă AI,"Testul grilă se dă la seminar, din cursurile 4-7.",test,teacher,TMP_TEST_05,train
+ACA_0237,Demo final BC,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+EXT_0150,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+EXT_0010,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+EXT_0134,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+PER_0111,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0032,Lucrare scrisă AL,"Lucrare scrisă din capitolele 4-8, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0162,Etapa 3 proiect DM,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+EXT_0013,Competiție sportivă,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+EXT_0029,Acțiune de voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+ACA_0109,Lucrare scrisă Economie,"Lucrare scrisă din capitolele 4-7, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0019,Parțial la Data mining,"Se dă parțialul din materia predată până acum, capitolele 1-5.",test,teacher,TMP_TEST_01,train
+ACA_0055,Verificare pe parcurs - Cibernetică economică,Verificarea pe parcurs are loc la seminar și contează 30% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0293,Prezentare lucrare OOP,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0343,Demonstrație proiect Econometrie,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0373,Documentație proiect IS,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0118,Test grilă Programare,"Testul grilă se dă la seminar, din cursurile 3-7.",test,teacher,TMP_TEST_05,train
+EXT_0057,Turneu de fotbal,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+EXT_0137,Sesiune online securitate cibernetică,Sesiune online cu un specialist în securitate cibernetică.,extracurricular,student,TMP_EXT_08,train
+ACA_0009,Evaluare intermediară Statistică,"Evaluare intermediară la seminar, cu exerciții din temele 1-5.",test,teacher,TMP_TEST_02,test
+ACA_0036,Cercetări operaționale: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 5 seminare.,test,teacher,TMP_TEST_02,test
+EXT_0139,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+EXT_0144,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0151,Tema 1 la Baze de date,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+ACA_0174,Tema 3 la Cibernetică economică,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0060,Parțial SE,Parțial cu subiecte din cursurile 4-7.,test,teacher,TMP_TEST_01,train
+ACA_0176,Documentația tehnică - Statistică,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0195,Documentație proiect CE,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0241,Documentație proiect BC,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0330,Predarea aplicației la Economie,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+ACA_0075,Test Advanced Programming,"Test grilă pe platforma de e-learning, 6 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0267,Prezentarea lucrării la Programarea calculatoarelor,"Prezentarea lucrării în fața grupei, maximum 11 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0059,Quiz AR,Mini-test din exercițiile rezolvate la ultimele 2 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0157,Documentație proiect Microeconomics,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0182,Temă de casă IA,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0193,Prezentare lucrare AI,"Prezentarea lucrării în fața grupei, maximum 13 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0203,Încărcare cod sursă SE,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0217,Raport proiect Econometrie,"Livrarea raportului de proiect, aproximativ 12 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0329,Livrare raport Databases,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+EXT_0093,Conferință studențească,Conferință cu invitați din industrie despre securitate cibernetică.,extracurricular,student,TMP_EXT_03,train
+PER_0034,Aniversare Vlad,Nu uita să îl suni pe Vlad de ziua lui.,personal,student,TMP_PER_01,train
+PER_0142,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+ACA_0048,Test de seminar la Computer Programming,"Testul de seminar intră în nota pe parcurs, capitolele 1-5.",test,teacher,TMP_TEST_08,train
+ACA_0054,Quiz Statistics,Mini-test din exercițiile rezolvate la ultimele 2 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0079,Quiz Economie,Mini-test din exercițiile rezolvate la ultimele 2 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0206,Documentație proiect DM,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+EXT_0036,Atelier practic de cloud computing,Atelier pentru studenți despre cloud computing.,extracurricular,student,TMP_EXT_02,train
+EXT_0078,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0002,Mini-test la Programare,Mini-test din exercițiile rezolvate la ultimele 2 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0018,Probă practică PA,Probă practică la laborator: rezolvați 5 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0038,Test seminar CP,"Testul de seminar intră în nota pe parcurs, capitolele 3-6.",test,teacher,TMP_TEST_08,train
+ACA_0254,Demo final Statistică,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0336,Documentația tehnică - Analiza seriilor de timp,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+EXT_0055,Conferința de dezvoltare web,Prezentări și discuții despre dezvoltare web.,extracurricular,student,TMP_EXT_03,train
+ACA_0035,Test de seminar la Statistică,"Test din exercițiile lucrate la seminar, 4 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0280,Prezentarea lucrării la Statistică multivariată,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+PER_0019,Aniversare Vlad,Nu uita să îl suni pe Vlad de ziua lui.,personal,student,TMP_PER_01,train
+PER_0054,Programare la service auto,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+ACA_0087,Evaluare intermediară SI,Evaluarea intermediară verifică noțiunile din primele 4 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0199,Livrare raport Econometrie,"Livrarea raportului de proiect, aproximativ 14 pagini.",proiect,teacher,TMP_PROJ_03,test
+PER_0045,Aniversare Elena,Nu uita să îl suni pe Elena de ziua lui.,personal,student,TMP_PER_01,train
+PER_0133,Drum acasă în weekend,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+ACA_0110,Lucrare scrisă AST,"Lucrare scrisă la seminar, cu 2 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0277,Demo final AI,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+PER_0073,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0053,Test grilă LS,"Test grilă pe platforma de e-learning, 5 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0056,Lucrare scrisă la Statistică,"Lucrare scrisă la seminar, cu 2 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0183,Raport proiect AL,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0187,Raport proiect PT,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0338,Demo final SI,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+EXT_0033,Club de lectură,Discuție la club despre dezvoltare web.,extracurricular,student,TMP_EXT_07,train
+EXT_0065,Atelier practic de cloud computing,"Workshop practic despre cloud computing, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+EXT_0089,Workshop analiza datelor,Atelier pentru studenți despre analiza datelor.,extracurricular,student,TMP_EXT_02,train
+PER_0104,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0374,Predare aplicație PT,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+PER_0013,Alergare în parc,Alergare de 4 km în parc.,personal,student,TMP_PER_04,train
+ACA_0252,Încărcare cod sursă Statistics,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0273,Predare aplicație CE,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0027,Hackathon antreprenoriat,"Hackathon de 48 de ore pe tema antreprenoriat, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+ACA_0020,Evaluare intermediară MFIA I,"Evaluare intermediară la seminar, cu exerciții din temele 1-3.",test,teacher,TMP_TEST_02,test
+ACA_0080,Statistică - parțial,Parțial cu subiecte din cursurile 2-4.,test,teacher,TMP_TEST_01,train
+ACA_0115,Test seminar CE,"Test din exercițiile lucrate la seminar, 6 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0208,Algebră liniară: etapa 1 a proiectului,Termen pentru livrabilul etapei 1 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0194,Încărcare cod sursă SD,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0353,Prezentarea lucrării la Microeconomie,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0065,Probă practică Statistics,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 25% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0090,Test seminar DM,"Test din exercițiile lucrate la seminar, 3 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0111,Statistics - parțial,Parțial cu subiecte din cursurile 4-8.,test,teacher,TMP_TEST_01,train
+PER_0022,Reînnoire abonament transport,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+EXT_0117,Voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+ACA_0073,Lucrare scrisă Microeconomics,"Lucrare scrisă la seminar, cu 2 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0372,Etapa 2 proiect BD,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0375,Cod sursă Programare avansată,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+PER_0129,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0309,Temă de casă PC,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+ACA_0361,Prezentarea lucrării la Programare,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+PER_0112,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+EXT_0046,Turneu de fotbal,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+ACA_0154,Predare aplicație Statistică,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0279,Prezentarea lucrării la Inginerie software,"Prezentarea lucrării în fața grupei, maximum 9 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0362,Raport proiect PA,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+EXT_0056,Acțiune de voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+ACA_0131,Tema 2 la Limba străină,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+ACA_0240,Tema 2 la Cercetări operaționale pentru IA,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+EXT_0039,Sesiune online analiza datelor,"Webinar gratuit despre analiza datelor, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+ACA_0179,Prezentarea lucrării la Cercetări operaționale,"Prezentarea lucrării în fața grupei, maximum 9 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0282,Temă de casă PC,Termen limită pentru tema de casă numărul 3.,proiect,teacher,TMP_PROJ_06,test
+ACA_0307,Demo final PT,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0344,Demo final CE,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0348,Temă de casă AL,Termen limită pentru tema de casă numărul 3.,proiect,teacher,TMP_PROJ_06,test
+EXT_0061,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+PER_0127,Ieșire cu prietenii,"Cină în oraș cu Ioana, rezervare făcută.",personal,student,TMP_PER_07,train
+EXT_0127,Atelier practic de robotică,Atelier pentru studenți despre robotică.,extracurricular,student,TMP_EXT_02,train
+OFF_0034,Zi liberă: Sfântul Andrei,Sfântul Andrei este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0034,test
+OFF_0035,Zi liberă: Ziua Națională,Ziua Națională este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0035,train
+PER_0081,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0017,Evaluare intermediară SM,"Evaluare intermediară la seminar, cu exerciții din temele 1-4.",test,teacher,TMP_TEST_02,test
+ACA_0314,Raport proiect FIA,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0369,Predare aplicație CO,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+PER_0144,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0226,Cod sursă Analiza riscului,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0289,Demo final AL,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0292,Etapa 3 proiect Econometrics,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0324,Încărcare cod sursă IA,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+EXT_0080,Hackathon studențesc,"Competiție de programare în echipă, tema inteligență artificială.",extracurricular,student,TMP_EXT_01,train
+EXT_0095,Conferință studențească,Conferință cu invitați din industrie despre design de produs.,extracurricular,student,TMP_EXT_03,train
+EXT_0099,Târg de internship-uri,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+PER_0143,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0058,Quiz LA,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0158,Cod sursă Cercetări operaționale pentru IA,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0189,Raport proiect AL,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+EXT_0076,Acțiune de voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+EXT_0114,Atelier practic de dezvoltare web,Atelier pentru studenți despre dezvoltare web.,extracurricular,student,TMP_EXT_02,train
+ACA_0145,Temă de casă Econometrie,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0321,Demonstrație proiect Bazele contabilității,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0370,Simulare economică: etapa 2 a proiectului,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+PER_0103,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+ACA_0104,Verificare pe parcurs - Sisteme dinamice,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0129,Algebră liniară: etapa 3 a proiectului,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0294,Încărcare cod sursă SE,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+EXT_0108,Sesiune online analiza datelor,"Webinar gratuit despre analiza datelor, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+PER_0046,Programare frizer,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+ACA_0168,Demonstrație proiect Economie,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0352,Etapa 1 proiect CP,Se încarcă livrabilul pentru etapa 1; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+EXT_0032,Workshop securitate cibernetică,Atelier pentru studenți despre securitate cibernetică.,extracurricular,student,TMP_EXT_02,train
+EXT_0111,Club de lectură,Discuție la club despre dezvoltare web.,extracurricular,student,TMP_EXT_07,train
+ACA_0094,Verificare pe parcurs - Inginerie software,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0211,Demo final AI,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0057,Test Statistică,"Testul grilă se dă la seminar, din cursurile 3-6.",test,teacher,TMP_TEST_05,train
+ACA_0067,Probă practică SE,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 40% din notă.",test,teacher,TMP_TEST_07,train
+PER_0070,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+EXT_0052,Competiție sportivă,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+ACA_0124,Verificare pe parcurs - Econometrie,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+EXT_0060,Conferință studențească,Prezentări și discuții despre robotică.,extracurricular,student,TMP_EXT_03,train
+ACA_0112,Quiz OOP,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0181,Demonstrație proiect Statistică,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0269,Predare aplicație Microeconomie,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0316,Predare aplicație BC,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0332,Temă de casă Statistică,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+EXT_0097,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+EXT_0102,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+ACA_0106,Evaluare intermediară BD,"Evaluare intermediară la seminar, cu exerciții din temele 2-6.",test,teacher,TMP_TEST_02,test
+ACA_0169,Raport proiect AI,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+PER_0093,Antrenament sală,Alergare de 4 km în parc.,personal,student,TMP_PER_04,train
+ACA_0102,Verificare pe parcurs - Matematici fundamentale pentru IA I,Verificarea pe parcurs are loc la seminar și contează 10% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0142,Tema 1 la Programarea calculatoarelor,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0256,Documentație proiect Statistics,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0270,Prezentarea lucrării la Limba străină,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+EXT_0121,Atelier practic de securitate cibernetică,"Workshop practic despre securitate cibernetică, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+PER_0033,Aniversare Elena,"Petrecere de ziua lui Elena, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+ACA_0012,Probă practică Microeconomie,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 25% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0108,Quiz Statistică,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0127,Demo final Statistică,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0149,Etapa 2 proiect AD,Se încarcă livrabilul pentru etapa 2; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+EXT_0031,Hackathon studențesc,"Competiție de programare în echipă, tema dezvoltare web.",extracurricular,student,TMP_EXT_01,train
+OFF_0005,"Sfârșit: Activitate didactică (semestrul I, partea 1)","Ultima zi din activitate didactică (semestrul I, partea 1) pentru toți anii de studiu. Perioada a început pe 28.09.2026.",administrativ,official,PR_TEACH_S1_A,train
+PER_0099,Aniversare Mihai,"Petrecere de ziua lui Mihai, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+EXT_0059,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+PER_0015,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+PER_0122,Cină cu Ana,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+OFF_0006,Început: Vacanța de iarnă,Începe vacanța de iarnă pentru toți anii de studiu. Perioada se încheie pe 10.01.2027.,vacanta,official,PR_WINTER,train
+EXT_0087,Târg de internship-uri,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+PER_0125,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+EXT_0143,Hackathon studențesc,"Hackathon de 48 de ore pe tema securitate cibernetică, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+PER_0147,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0031,Cină cu Andrei,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+PER_0049,Reînnoire abonament transport,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+PER_0026,Ziua lui Irina,Nu uita să îl suni pe Irina de ziua lui.,personal,student,TMP_PER_01,train
+EXT_0149,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+PER_0028,Aniversare Radu,Nu uita să îl suni pe Radu de ziua lui.,personal,student,TMP_PER_01,train
+PER_0107,Plată chirie,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+PER_0072,Cină cu Bogdan,"Cină în oraș cu Bogdan, rezervare făcută.",personal,student,TMP_PER_07,train
+EXT_0047,Voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+PER_0083,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+PER_0091,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+EXT_0009,Acțiune de voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+EXT_0021,Hackathon analiza datelor,"Hackathon de 48 de ore pe tema analiza datelor, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+PER_0085,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+PER_0138,Ziua lui Elena,"Petrecere de ziua lui Elena, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+PER_0115,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+PER_0067,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+EXT_0022,Club de lectură,Discuție la club despre robotică.,extracurricular,student,TMP_EXT_07,train
+EXT_0023,Acțiune de voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+PER_0053,Alergare în parc,Alergare de 8 km în parc.,personal,student,TMP_PER_04,train
+EXT_0037,Competiție sportivă,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+PER_0148,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+EXT_0088,Voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+PER_0108,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+OFF_0036,Zi liberă: Boboteaza,Boboteaza este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0036,test
+OFF_0037,Zi liberă: Sfântul Ioan,Sfântul Ioan este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0037,test
+EXT_0128,Atelier practic de analiza datelor,"Workshop practic despre analiza datelor, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+EXT_0135,Conferință studențească,Prezentări și discuții despre robotică.,extracurricular,student,TMP_EXT_03,train
+PER_0086,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+EXT_0079,Voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+EXT_0085,Târg de internship-uri,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+OFF_0007,Sfârșit: Vacanța de iarnă,Ultima zi din vacanța de iarnă pentru toți anii de studiu. Perioada a început pe 21.12.2026.,vacanta,official,PR_WINTER,train
+ACA_0147,Raport proiect OOP,"Livrarea raportului de proiect, aproximativ 10 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0201,Prezentarea lucrării la Algebră liniară,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0225,Etapa 3 proiect Economie,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+OFF_0008,"Început: Activitate didactică (semestrul I, partea 2)","Începe activitate didactică (semestrul I, partea 2) pentru toți anii de studiu. Perioada se încheie pe 23.01.2027.",administrativ,official,PR_TEACH_S1_B,test
+PER_0074,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0011,Probă practică Programare,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 40% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0049,Parțial la Econometrie,"Se dă parțialul din materia predată până acum, capitolele 1-5.",test,teacher,TMP_TEST_01,train
+ACA_0160,Predarea aplicației la Statistică multivariată,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+PER_0043,Ziua lui Elena,Nu uita să îl suni pe Elena de ziua lui.,personal,student,TMP_PER_01,train
+ACA_0128,Predarea aplicației la Sisteme dinamice,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0266,Cod sursă Microeconomics,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0308,Încărcare cod sursă SI,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+PER_0009,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+PER_0117,Cumpărături săptămânale,Cumpărături pentru camera de cămin.,personal,student,TMP_PER_06,train
+ACA_0290,Temă de casă COIA,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+ACA_0349,Predare aplicație Microeconomics,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+PER_0063,Plecare acasă,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0006,Quiz BD,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0014,Verificare pe parcurs - Databases,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0116,Statistică: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 3 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0367,Linear Algebra: etapa 3 a proiectului,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+PER_0057,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0042,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+ACA_0093,Lucrare scrisă Microeconomie,"Lucrare scrisă la seminar, cu 3 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0173,Cibernetică economică: etapa 1 a proiectului,Termen pentru livrabilul etapei 1 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0177,Documentația tehnică - Economie,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0010,Evaluare la laborator - Artificial Intelligence,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 20% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0357,Raport proiect BC,"Livrarea raportului de proiect, aproximativ 11 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0365,Tema 1 la Sisteme dinamice,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+EXT_0094,Competiție sportivă,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+EXT_0142,Conferință studențească,Prezentări și discuții despre design de produs.,extracurricular,student,TMP_EXT_03,train
+ACA_0070,Verificare pe parcurs - Data mining,Verificarea pe parcurs are loc la seminar și contează 10% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0120,Econometrie - parțial,Parțialul acoperă primele 6 capitole din curs.,test,teacher,TMP_TEST_01,train
+ACA_0039,Quiz PT,Mini-test din exercițiile rezolvate la ultimele 4 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0209,Tema 3 la Algebră liniară,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0213,Predare aplicație BD,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0068,Webinar analiza datelor,Sesiune online cu un specialist în analiza datelor.,extracurricular,student,TMP_EXT_08,train
+OFF_0009,"Sfârșit: Activitate didactică (semestrul I, partea 2)","Ultima zi din activitate didactică (semestrul I, partea 2) pentru toți anii de studiu. Perioada a început pe 11.01.2027.",administrativ,official,PR_TEACH_S1_B,test
+EXT_0073,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+OFF_0038,Zi liberă: Unirea Principatelor Române,Unirea Principatelor Române este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0038,train
+PER_0084,Ziua lui Mihai,"Petrecere de ziua lui Mihai, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+ACA_0470,Grilă finală Programarea calculatoarelor,Examen tip grilă cu 60 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+EXT_0145,Sesiune online antreprenoriat,"Webinar gratuit despre antreprenoriat, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+OFF_0010,Început: Sesiunea de iarnă,Începe sesiunea de iarnă pentru toți anii de studiu. Perioada se încheie pe 13.02.2027.,sesiune,official,PR_WINTER_SESSION,train
+ACA_0420,Programare - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0421,Evaluarea de semestru la Statistică multivariată,"Evaluare de semestru, contează 30% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0442,Evaluare finală PA,"Evaluare finală cu subiecte teoretice și aplicații, pondere 30% din notă.",examen,teacher,TMP_EXAM_02,train
+ACA_0459,Inginerie software - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0475,Statistică multivariată - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0492,Examen Econometrie,"Examen scris din întreaga materie, cu 3 subiecte.",examen,teacher,TMP_EXAM_01,train
+EXT_0005,Webinar design de produs,Sesiune online cu un specialist în design de produs.,extracurricular,student,TMP_EXT_08,train
+ACA_0441,Evaluarea de semestru la Software Engineering,"Evaluare de semestru, contează 10% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0446,Prognoză economică - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0464,Examen oral IS,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0481,Sisteme dinamice - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0491,Statistică inferențială - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0399,Evaluare de semestru Econometrie,Evaluarea de semestru stabilește nota finală la disciplină.,examen,teacher,TMP_EXAM_04,train
+ACA_0402,Evaluare finală SD,"Evaluare finală cu subiecte teoretice și aplicații, pondere 20% din notă.",examen,teacher,TMP_EXAM_02,train
+ACA_0410,Evaluarea de semestru la Programare orientată pe obiecte,Evaluarea de semestru stabilește nota finală la disciplină.,examen,teacher,TMP_EXAM_04,train
+ACA_0426,Econometrie: evaluare finală,"Evaluare finală cu subiecte teoretice și aplicații, pondere 30% din notă.",examen,teacher,TMP_EXAM_02,train
+ACA_0460,Oral Analiza datelor,"Proba orală din materia predată la curs, 2 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0486,Grilă finală Algebră liniară,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0497,Evaluare finală LA,"Evaluare finală cu subiecte teoretice și aplicații, pondere 25% din notă.",examen,teacher,TMP_EXAM_02,train
+ACA_0424,Examen sesiune Statistics,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0443,Algebră liniară: evaluare finală,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0488,Evaluare finală Microeconomie,"Evaluare finală cu subiecte teoretice și aplicații, pondere 40% din notă.",examen,teacher,TMP_EXAM_02,train
+EXT_0106,Club de lectură,Discuție la club despre cloud computing.,extracurricular,student,TMP_EXT_07,train
+EXT_0126,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+ACA_0469,Examen grilă SI,Examen tip grilă cu 50 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+ACA_0493,Examen oral AL,"Proba orală din materia predată la curs, 6 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+PER_0060,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0400,Examen final Data mining,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0411,Evaluare de semestru CP,"Evaluare de semestru, contează 15% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0461,Examen BD,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+EXT_0011,Hackathon studențesc,"Hackathon de 48 de ore pe tema analiza datelor, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0146,Atelier practic de dezvoltare web,"Workshop practic despre dezvoltare web, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+ACA_0381,Evaluare de semestru CO,"Evaluare de semestru, contează 40% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0383,Examen oral Statistică,"Proba orală din materia predată la curs, 3 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0398,Examen oral Statistică,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0447,Probă scrisă OOP,Proba scrisă cuprinde 2 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0451,Grilă finală Object-Oriented Programming,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0476,Examen grilă BD,Examen tip grilă cu 30 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+EXT_0002,Webinar cloud computing,Sesiune online cu un specialist în cloud computing.,extracurricular,student,TMP_EXT_08,train
+PER_0038,Ieșire cu prietenii,"Cină în oraș cu Maria, rezervare făcută.",personal,student,TMP_PER_07,train
+ACA_0395,Evaluare finală Programare,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0397,Examen oral Microeconomie,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0407,Probă scrisă Statistică,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0435,Evaluare de semestru PC,"Evaluare de semestru, contează 15% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0463,Examen sesiune PT,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0483,Examen final Simulare economică,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0489,Grilă finală Baze de date,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0380,Examen final Programare orientată pe obiecte,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0384,Oral Matematici fundamentale pentru IA I,"Proba orală din materia predată la curs, 2 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0409,Examen grilă AST,Examen tip grilă cu 20 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+ACA_0423,Examen final Microeconomics,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0428,Oral Baze de date,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0458,Probabilități: evaluare finală,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0477,Evaluare de semestru AI,"Evaluare de semestru, contează 10% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0478,Economie - examen în sesiune,Examen în sesiune; se intră pe baza carnetului de student.,examen,teacher,TMP_EXAM_07,test
+ACA_0494,Examen grilă AL,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0495,Probability Theory - probă scrisă,Proba scrisă cuprinde 2 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+PER_0130,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0414,Evaluare finală AST,"Evaluare finală cu subiecte teoretice și aplicații, pondere 25% din notă.",examen,teacher,TMP_EXAM_02,train
+EXT_0043,Hackathon studențesc,"Hackathon de 48 de ore pe tema design de produs, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0053,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+PER_0011,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0106,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+PER_0120,Cină cu Bogdan,"Cină în oraș cu Bogdan, rezervare făcută.",personal,student,TMP_PER_07,train
+ACA_0453,Advanced Programming - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0500,Examen final Advanced Programming,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+EXT_0077,Atelier practic de dezvoltare web,"Workshop practic despre dezvoltare web, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+ACA_0390,Examen grilă CE,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0457,Statistică - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+EXT_0091,Webinar analiza datelor,"Webinar gratuit despre analiza datelor, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+ACA_0377,Examen oral Statistică,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0394,Examen final Statistică,"Examen scris din întreaga materie, cu 2 subiecte.",examen,teacher,TMP_EXAM_01,train
+ACA_0454,Examen Probabilități,"Examen scris din întreaga materie, cu 2 subiecte.",examen,teacher,TMP_EXAM_01,train
+ACA_0472,Prognoză economică: evaluare finală,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0498,Econometrie: evaluare finală,"Evaluare finală cu subiecte teoretice și aplicații, pondere 25% din notă.",examen,teacher,TMP_EXAM_02,train
+EXT_0081,Târg de cariere,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+PER_0008,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0376,Examen oral Econometrie,"Proba orală din materia predată la curs, 6 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0406,Economie - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0425,Examen grilă Microeconomie,Examen tip grilă cu 40 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+ACA_0440,Evaluare de semestru BC,"Evaluare de semestru, contează 20% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0473,Examen FIA,"Examen scris din întreaga materie, cu 5 subiecte.",examen,teacher,TMP_EXAM_01,train
+EXT_0024,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+PER_0094,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0391,Examen grilă PC,Examen tip grilă cu 40 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+ACA_0422,Examen final Programare,"Examen scris din întreaga materie, cu 2 subiecte.",examen,teacher,TMP_EXAM_01,train
+ACA_0449,Oral Econometrics,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+OFF_0011,Sfârșit: Sesiunea de iarnă,Ultima zi din sesiunea de iarnă pentru toți anii de studiu. Perioada a început pe 25.01.2027.,sesiune,official,PR_WINTER_SESSION,train
+PER_0020,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0052,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+PER_0018,Plata întreținerii,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+OFF_0012,Început: Vacanța intersemestrială,Începe vacanța intersemestrială pentru toți anii de studiu. Perioada se încheie pe 21.02.2027.,vacanta,official,PR_INTERSEM,train
+EXT_0083,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+PER_0136,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+EXT_0105,Hackathon studențesc,"Competiție de programare în echipă, tema securitate cibernetică.",extracurricular,student,TMP_EXT_01,train
+EXT_0042,Atelier practic de inteligență artificială,Atelier pentru studenți despre inteligență artificială.,extracurricular,student,TMP_EXT_02,train
+EXT_0058,Voluntariat,Voluntariat la un eveniment caritabil.,extracurricular,student,TMP_EXT_04,test
+EXT_0064,Sesiune online analiza datelor,Sesiune online cu un specialist în analiza datelor.,extracurricular,student,TMP_EXT_08,train
+OFF_0013,Sfârșit: Vacanța intersemestrială,Ultima zi din vacanța intersemestrială pentru toți anii de studiu. Perioada a început pe 15.02.2027.,vacanta,official,PR_INTERSEM,train
+ACA_0215,Demonstrație proiect Analiză matematică,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0287,Mobile Applications: etapa 3 a proiectului,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+OFF_0014,"Început: Activitate didactică (semestrul II, partea 1)","Începe activitate didactică (semestrul II, partea 1) pentru toți anii de studiu. Perioada se încheie pe 24.04.2027.",administrativ,official,PR_TEACH_S2_A,train
+ACA_0076,Mini-test la Mobile Applications,Mini-test din exercițiile rezolvate la ultimele 3 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0150,Încărcare cod sursă AIA,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0220,Demo final SP,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+PER_0035,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0238,Prezentarea lucrării la Data Structures,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0250,Cod sursă Structuri de date,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0366,Predare aplicație DM,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0020,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0007,Quiz MA,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0052,Macroeconomie: evaluare intermediară,"Evaluare intermediară la seminar, cu exerciții din temele 4-7.",test,teacher,TMP_TEST_02,test
+ACA_0223,Documentație proiect IS,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+PER_0078,Reînnoire abonament transport,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+PER_0096,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+PER_0032,Antrenament sală,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+EXT_0051,Întâlnire club analiza datelor,Discuție la club despre analiza datelor.,extracurricular,student,TMP_EXT_07,train
+PER_0075,Ziua lui Andrei,Nu uita să îl suni pe Andrei de ziua lui.,personal,student,TMP_PER_01,train
+ACA_0136,Temă de casă Finanțe,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+ACA_0148,Predare aplicație TJ,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0167,Demonstrație proiect Contabilitate,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0371,Prezentarea lucrării la Economie computațională,"Prezentarea lucrării în fața grupei, maximum 10 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+EXT_0026,Hackathon robotică,"Hackathon de 48 de ore pe tema robotică, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0138,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+PER_0088,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0051,Aplicații ale inteligenței artificiale: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 5 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0097,Parțial AM,Parțial cu subiecte din cursurile 4-6.,test,teacher,TMP_TEST_01,train
+ACA_0170,Predarea aplicației la Modelare decizională,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0347,Documentație proiect Macroeconomics,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+EXT_0040,Hackathon studențesc,"Hackathon de 48 de ore pe tema analiza datelor, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0130,Sesiune online antreprenoriat,Sesiune online cu un specialist în antreprenoriat.,extracurricular,student,TMP_EXT_08,train
+PER_0039,Cină cu Ana,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0072,Evaluare la laborator - Probabilități,Probă practică la laborator: rezolvați 5 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0101,Lucrare scrisă la Matematici fundamentale pentru IA II,"Lucrare scrisă la seminar, cu 6 subiecte.",test,teacher,TMP_TEST_04,test
+PER_0139,Cumpărături săptămânale,Cumpărături pentru camera de cămin.,personal,student,TMP_PER_06,train
+ACA_0146,Încărcare cod sursă Contabilitate,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0191,Predare aplicație TJ,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+ACA_0221,Temă de casă ME,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0306,Raport proiect CIAE,"Livrarea raportului de proiect, aproximativ 17 pagini.",proiect,teacher,TMP_PROJ_03,test
+EXT_0131,Târg de internship-uri,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0296,Tema 2 la Analiză multidimensională,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0339,Predare aplicație IS,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+PER_0119,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0021,Lucrare scrisă la Optimizare,"Lucrare scrisă la seminar, cu 2 subiecte.",test,teacher,TMP_TEST_04,test
+PER_0055,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+PER_0089,Reînnoire abonament transport,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+PER_0095,Drum acasă în weekend,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+PER_0048,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0037,Test de seminar la Finanțe,"Test din exercițiile lucrate la seminar, 4 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0137,Temă de casă VD,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+EXT_0113,Sesiune online cloud computing,Sesiune online cu un specialist în cloud computing.,extracurricular,student,TMP_EXT_08,train
+ACA_0202,Demonstrație proiect Rețele de calculatoare,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0204,Cod sursă Modelare economică,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0232,Documentație proiect ST,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+EXT_0122,Club de lectură,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+PER_0069,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+ACA_0069,Test Finanțe,"Test grilă pe platforma de e-learning, 3 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0077,Parțial DM,Parțialul acoperă primele 4 capitole din curs.,test,teacher,TMP_TEST_01,train
+ACA_0027,Evaluare la laborator - Data Mining,Probă practică la laborator: rezolvați 2 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0275,Documentație proiect AM,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0319,Prezentare lucrare CIAE,"Prezentarea lucrării în fața grupei, maximum 13 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0281,Demo final MA,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+EXT_0120,Târg de internship-uri,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+PER_0040,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0066,Test seminar SD,"Testul de seminar intră în nota pe parcurs, capitolele 2-5.",test,teacher,TMP_TEST_08,train
+PER_0097,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+PER_0113,Programare la service auto,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+PER_0145,Cumpărături pentru cămin,Cumpărături pentru camera de cămin.,personal,student,TMP_PER_06,train
+ACA_0311,Predarea aplicației la Contabilitate,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+PER_0017,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0235,Demo final MS,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0082,Test Accounting,"Test grilă pe platforma de e-learning, 5 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0236,Tema 3 la Analiză matematică,Termen limită pentru tema de casă numărul 3.,proiect,teacher,TMP_PROJ_06,test
+EXT_0133,Târg de internship-uri,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0045,Quiz AM,"Quiz scurt la începutul seminarului, din tema săptămânii trecute.",test,teacher,TMP_TEST_06,train
+ACA_0105,Lucrare scrisă la Mobile Applications,"Lucrare scrisă din capitolele 4-7, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0155,Raport proiect Contabilitate,"Livrarea raportului de proiect, aproximativ 16 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0363,Raport proiect SE,"Livrarea raportului de proiect, aproximativ 10 pagini.",proiect,teacher,TMP_PROJ_03,test
+EXT_0112,Hackathon studențesc,"Competiție de programare în echipă, tema robotică.",extracurricular,student,TMP_EXT_01,train
+ACA_0284,Documentația tehnică - Vizualizarea datelor,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0315,Temă de casă SD,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0144,Demonstrație proiect Mathematical Analysis,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0172,Documentația tehnică - Cibernetica Inteligenței Artificiale în Economie,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0141,Prezentare lucrare Contabilitate,"Prezentarea lucrării în fața grupei, maximum 8 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0251,Analiză multidimensională: etapa 2 a proiectului,Se încarcă livrabilul pentru etapa 2; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0089,Verificare pe parcurs - Analiză matematică,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0246,Temă de casă SD,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+ACA_0271,Raport proiect DM,"Livrarea raportului de proiect, aproximativ 20 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0302,Prezentarea lucrării la Structuri de date,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0042,Verificare pe parcurs - Securitate informatică,Verificarea pe parcurs are loc la seminar și contează 25% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0230,Documentație proiect SI,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+ACA_0163,Tema 1 la Sisteme de operare,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+ACA_0192,Livrare raport Data Mining,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+PER_0005,Plată chirie,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+ACA_0003,Contabilitate: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 2 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0013,Parțial Macroeconomics,"Se dă parțialul din materia predată până acum, capitolele 1-2.",test,teacher,TMP_TEST_01,train
+ACA_0114,Evaluare la laborator - Contabilitate,Probă practică la laborator: rezolvați 6 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0034,Evaluare la laborator - Analiză matematică,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 10% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0117,Quiz MA,Mini-test din exercițiile rezolvate la ultimele 3 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0121,Test seminar Contabilitate,"Testul de seminar intră în nota pe parcurs, capitolele 3-5.",test,teacher,TMP_TEST_08,train
+ACA_0249,Încărcare cod sursă SI,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+EXT_0030,Târg de internship-uri,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+ACA_0300,Raport proiect MFIA II,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0046,Test Data Mining,"Test grilă pe platforma de e-learning, 4 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0231,Etapa 1 proiect DM,Se încarcă livrabilul pentru etapa 1; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0304,Raport proiect AM,"Livrarea raportului de proiect, aproximativ 20 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0318,Predare aplicație SP,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0024,Analiză matematică: evaluare intermediară,"Evaluare intermediară la seminar, cu exerciții din temele 2-4.",test,teacher,TMP_TEST_02,test
+ACA_0062,Mini-test la Data Mining,Mini-test din exercițiile rezolvate la ultimele 3 seminare.,test,teacher,TMP_TEST_06,train
+ACA_0084,Lucrare scrisă la Statistică economică,"Lucrare scrisă din capitolele 3-6, fără materiale ajutătoare.",test,teacher,TMP_TEST_04,test
+ACA_0184,Documentația tehnică - Analiză matematică,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0210,Livrare raport Management,"Livrarea raportului de proiect, aproximativ 20 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0258,Cod sursă Modelare economică,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+EXT_0062,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+ACA_0043,Serii de timp: evaluare intermediară,Evaluarea intermediară verifică noțiunile din primele 4 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0337,Încărcare cod sursă AM,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0359,Structuri de date: etapa 3 a proiectului,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+EXT_0103,Conferință studențească,Prezentări și discuții despre design de produs.,extracurricular,student,TMP_EXT_03,train
+ACA_0125,Analiză matematică - parțial,Parțial cu subiecte din cursurile 3-6.,test,teacher,TMP_TEST_01,train
+ACA_0214,Documentația tehnică - Mathematical Analysis,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0331,Raport proiect AIA,"Livrarea raportului de proiect, aproximativ 18 pagini.",proiect,teacher,TMP_PROJ_03,test
+ACA_0334,Raport proiect AM,"Livrarea raportului de proiect, aproximativ 20 pagini.",proiect,teacher,TMP_PROJ_03,test
+EXT_0100,Competiție sportivă,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+ACA_0196,Prezentarea lucrării la Proiect software,"Prezentarea lucrării în fața grupei, maximum 8 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0288,Prezentare lucrare RC,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0029,Test de seminar la Mobile Applications,"Testul de seminar intră în nota pe parcurs, capitolele 1-4.",test,teacher,TMP_TEST_08,train
+ACA_0081,Verificare pe parcurs ME,Verificarea pe parcurs are loc la seminar și contează 25% din nota finală.,test,teacher,TMP_TEST_03,train
+PER_0149,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0186,Prezentare lucrare ST,"Prezentarea lucrării în fața grupei, maximum 10 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0276,Încărcare cod sursă SE,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0096,Probă practică AM,Probă practică la laborator: rezolvați 5 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0248,Predarea aplicației la Data mining,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+ACA_0301,Documentație proiect VD,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0166,Contabilitate: etapa 2 a proiectului,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0263,Demo final AR,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0274,Cod sursă Statistică matematică,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0050,Test seminar SD,"Test din exercițiile lucrate la seminar, 4 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0291,Documentația tehnică - Analiză matematică,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+EXT_0072,Competiție sportivă,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+ACA_0123,Finanțe - parțial,"Se dă parțialul din materia predată până acum, capitolele 1-6.",test,teacher,TMP_TEST_01,train
+ACA_0239,Temă de casă PE,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0345,Predarea aplicației la Data Structures,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0139,Documentația tehnică - Analiza riscului,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+EXT_0123,Turneu de fotbal,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+ACA_0023,Test seminar SI,"Test din exercițiile lucrate la seminar, 6 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0262,Predarea aplicației la Accounting,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+EXT_0054,Târg de internship-uri,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+PER_0064,Ieșire cu prietenii,"Cină în oraș cu Ana, rezervare făcută.",personal,student,TMP_PER_07,train
+ACA_0031,Evaluare intermediară SM,"Evaluare intermediară la seminar, cu exerciții din temele 1-4.",test,teacher,TMP_TEST_02,test
+ACA_0040,Verificare pe parcurs - Structuri de date și algoritmi,Verificare pe parcurs din materia de la seminar.,test,teacher,TMP_TEST_03,train
+ACA_0228,Predare aplicație CO,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+EXT_0014,Sesiune online cloud computing,"Webinar gratuit despre cloud computing, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+ACA_0041,Modelare decizională - parțial,"Se dă parțialul din materia predată până acum, capitolele 1-5.",test,teacher,TMP_TEST_01,train
+ACA_0224,Prezentarea lucrării la Structuri de date și algoritmi,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0283,Cod sursă Serii de timp,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+EXT_0006,Sesiune online inteligență artificială,"Webinar gratuit despre inteligență artificială, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+EXT_0018,Conferința de design de produs,Prezentări și discuții despre design de produs.,extracurricular,student,TMP_EXT_03,train
+ACA_0341,Macroeconomie: etapa 1 a proiectului,Termen pentru livrabilul etapei 1 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0354,Prezentarea lucrării la Rețele de calculatoare,"Prezentarea lucrării în fața grupei, maximum 15 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+PER_0014,Drum acasă în weekend,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+PER_0124,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0138,Prezentare lucrare Contabilitate,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0286,Cod sursă Rețele de calculatoare,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0310,Etapa 2 proiect OR,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+PER_0079,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0152,Cod sursă Inteligență artificială,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0278,Cod sursă Serii de timp,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0355,Prezentarea lucrării la Management,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+OFF_0015,"Sfârșit: Activitate didactică (semestrul II, partea 1)","Ultima zi din activitate didactică (semestrul II, partea 1) pentru toți anii de studiu. Perioada a început pe 22.02.2027.",administrativ,official,PR_TEACH_S2_A,train
+OFF_0016,Început: Vacanța de Paști și Vinerea Mare,Începe vacanța de Paști și Vinerea Mare pentru toți anii de studiu. Perioada se încheie pe 30.04.2027.,vacanta,official,PR_EASTER,train
+EXT_0125,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+OFF_0017,Sfârșit: Vacanța de Paști și Vinerea Mare,Ultima zi din vacanța de Paști și Vinerea Mare pentru toți anii de studiu. Perioada a început pe 26.04.2027.,vacanta,official,PR_EASTER,train
+OFF_0039,Zi liberă: Vinerea Mare,Vinerea Mare este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0039,train
+OFF_0018,"Început: Activitate didactică (semestrul II, partea 2)","Începe activitate didactică (semestrul II, partea 2) pentru toți anii de studiu. Perioada se încheie pe 05.06.2027.",administrativ,official,PR_TEACH_S2_B,train
+OFF_0040,Zi liberă: A doua zi de Paști,A doua zi de Paști este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0040,train
+PER_0061,Aniversare Elena,"Petrecere de ziua lui Elena, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+PER_0132,Cumpărături săptămânale,Cumpărături pentru camera de cămin.,personal,student,TMP_PER_06,train
+OFF_0041,Zi liberă: A treia zi de Paști,A treia zi de Paști este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0041,test
+ACA_0071,Test Modelare decizională,"Testul grilă se dă la seminar, din cursurile 3-5.",test,teacher,TMP_TEST_05,train
+ACA_0107,Evaluare la laborator - Analiză matematică,"Evaluare practică din aplicațiile lucrate la laborator, punctaj 20% din notă.",test,teacher,TMP_TEST_07,train
+ACA_0134,Prezentarea lucrării la Securitate informatică,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+ACA_0159,Programare web: etapa 1 a proiectului,Termen pentru livrabilul etapei 1 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0219,Demonstrație proiect Mobile Applications,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+EXT_0096,Conferința de inteligență artificială,Conferință cu invitați din industrie despre inteligență artificială.,extracurricular,student,TMP_EXT_03,train
+PER_0021,Ieșire cu prietenii,"Cină în oraș cu Mihai, rezervare făcută.",personal,student,TMP_PER_07,train
+PER_0110,Antrenament sală,Alergare de 4 km în parc.,personal,student,TMP_PER_04,train
+ACA_0133,Etapa 2 proiect TJ,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0268,Documentație proiect AM,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0272,Demo final AM,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0197,Temă de casă MD,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+ACA_0218,Tema 2 la Modelare decizională,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+EXT_0124,Întâlnire club cloud computing,Discuție la club despre cloud computing.,extracurricular,student,TMP_EXT_07,train
+PER_0029,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+EXT_0148,Conferința de inteligență artificială,Conferință cu invitați din industrie despre inteligență artificială.,extracurricular,student,TMP_EXT_03,train
+PER_0077,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+PER_0003,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0150,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0026,Verificare pe parcurs AR,Verificarea pe parcurs are loc la seminar și contează 10% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0247,Demonstrație proiect Matematici fundamentale pentru IA II,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+PER_0037,Plata întreținerii,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0047,Lucrare scrisă MD,"Lucrare scrisă la seminar, cu 6 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0074,Test Probabilități,"Testul grilă se dă la seminar, din cursurile 4-8.",test,teacher,TMP_TEST_05,train
+ACA_0135,Cod sursă Data Structures,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0346,Livrare raport Information Security,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0364,Livrare raport Aplicații ale inteligenței artificiale,"Livrarea raportului de proiect, aproximativ 16 pagini.",proiect,teacher,TMP_PROJ_03,test
+PER_0098,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0130,Documentație proiect Contabilitate,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+ACA_0245,Demonstrație proiect Management,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+ACA_0328,Predarea aplicației la Modelare statistică,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0074,Întâlnire club antreprenoriat,Întâlnirea săptămânală a clubului studențesc.,extracurricular,student,TMP_EXT_07,train
+ACA_0153,Predarea aplicației la Computer Networks,"Se predă aplicația finală, împreună cu documentația.",proiect,teacher,TMP_PROJ_01,train
+PER_0116,Alergare în parc,Alergare de 10 km în parc.,personal,student,TMP_PER_04,train
+ACA_0100,Evaluare intermediară AR,Evaluarea intermediară verifică noțiunile din primele 3 seminare.,test,teacher,TMP_TEST_02,test
+ACA_0126,Cod sursă Serii de timp,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0161,Analiză multidimensională: etapa 3 a proiectului,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0358,Încărcare cod sursă SD,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0360,Prezentarea lucrării la Accounting,"Prezentarea lucrării în fața grupei, maximum 9 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+PER_0044,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+PER_0137,Cină cu Maria,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0088,Verificare pe parcurs AIA,Verificarea pe parcurs are loc la seminar și contează 15% din nota finală.,test,teacher,TMP_TEST_03,train
+ACA_0325,Tema 1 la Contabilitate,Termen limită pentru tema de casă numărul 1.,proiect,teacher,TMP_PROJ_06,test
+EXT_0066,Webinar antreprenoriat,"Webinar gratuit despre antreprenoriat, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+PER_0027,Antrenament sală,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0255,Etapa 2 proiect DM,Termen pentru livrabilul etapei 2 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0297,Predare aplicație PW,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+PER_0059,Cumpărături pentru cămin,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+ACA_0092,Test de seminar la Information Security,"Test din exercițiile lucrate la seminar, 6 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0200,Predare aplicație Contabilitate,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+ACA_0322,Etapa 2 proiect ST,Se încarcă livrabilul pentru etapa 2; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0078,Test grilă DM,"Test grilă pe platforma de e-learning, 3 întrebări din curs.",test,teacher,TMP_TEST_05,train
+ACA_0005,Test grilă VD,"Testul grilă se dă la seminar, din cursurile 1-5.",test,teacher,TMP_TEST_05,train
+ACA_0165,Tema 2 la Metode de previziune,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0198,Încărcare cod sursă SDA,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0356,Prezentarea lucrării la Data Mining,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+PER_0123,Reînnoire abonament transport,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+ACA_0205,Modelare statistică: etapa 3 a proiectului,Termen pentru livrabilul etapei 3 din proiect.,proiect,teacher,TMP_PROJ_05,train
+ACA_0326,Raport proiect MA,"Livrarea raportului de proiect, aproximativ 17 pagini.",proiect,teacher,TMP_PROJ_03,test
+EXT_0001,Hackathon studențesc,"Hackathon de 48 de ore pe tema securitate cibernetică, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0098,Târg de cariere,"Întâlniri cu angajatori, de pregătit CV-ul.",extracurricular,student,TMP_EXT_05,train
+ACA_0061,Parțial la Modelare statistică,Parțialul acoperă primele 5 capitole din curs.,test,teacher,TMP_TEST_01,train
+ACA_0233,Documentație proiect SI,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+EXT_0129,Conferință studențească,Conferință cu invitați din industrie despre dezvoltare web.,extracurricular,student,TMP_EXT_03,train
+EXT_0140,Workshop cloud computing,Atelier pentru studenți despre cloud computing.,extracurricular,student,TMP_EXT_02,train
+PER_0140,Plecare acasă,"Trenul spre casă, de luat bagajul de dimineață.",personal,student,TMP_PER_03,test
+ACA_0098,Evaluare la laborator - Analiză matematică,Probă practică la laborator: rezolvați 3 exerciții pe calculator.,test,teacher,TMP_TEST_07,train
+ACA_0190,Temă de casă SM,Termen limită pentru tema de casă numărul 2.,proiect,teacher,TMP_PROJ_06,test
+ACA_0285,Documentație proiect Contabilitate,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+EXT_0003,Conferință studențească,Prezentări și discuții despre securitate cibernetică.,extracurricular,student,TMP_EXT_03,train
+ACA_0351,Temă de casă Management,"Tema se trimite pe platforma de e-learning, rezolvarea individuală.",proiect,teacher,TMP_PROJ_06,test
+ACA_0063,Test seminar MS,"Test din exercițiile lucrate la seminar, 4 probleme.",test,teacher,TMP_TEST_08,train
+ACA_0064,Parțial MA,Parțial cu subiecte din cursurile 3-7.,test,teacher,TMP_TEST_01,train
+ACA_0164,Demo final Contabilitate,Demonstrația aplicației în fața cadrului didactic.,proiect,teacher,TMP_PROJ_08,train
+ACA_0180,Încărcare cod sursă AM,Încărcați codul sursă pe platformă până la această dată.,proiect,teacher,TMP_PROJ_02,train
+ACA_0259,Prezentarea lucrării la Prognoză economică,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+EXT_0119,Hackathon analiza datelor,"Competiție de programare în echipă, tema analiza datelor.",extracurricular,student,TMP_EXT_01,train
+EXT_0082,Conferința de robotică,Conferință cu invitați din industrie despre robotică.,extracurricular,student,TMP_EXT_03,train
+ACA_0261,Etapa 3 proiect Optimizare,Se încarcă livrabilul pentru etapa 3; evaluarea are loc la seminar.,proiect,teacher,TMP_PROJ_05,train
+ACA_0323,Predarea aplicației la Software Project,Termen pentru predarea aplicației dezvoltate în echipă.,proiect,teacher,TMP_PROJ_01,train
+EXT_0007,Turneu de fotbal,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+EXT_0070,Workshop robotică,Atelier pentru studenți despre robotică.,extracurricular,student,TMP_EXT_02,train
+OFF_0042,Zi liberă: Ziua Copilului,Ziua Copilului este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0042,train
+ACA_0207,Cod sursă Programare web,"Codul sursă se încarcă într-o arhivă, împreună cu fișierul README.",proiect,teacher,TMP_PROJ_02,train
+ACA_0264,Documentația tehnică - Accounting,Predarea documentației tehnice a proiectului de echipă.,proiect,teacher,TMP_PROJ_07,train
+PER_0100,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0305,Prezentarea lucrării la Web Programming,Fiecare echipă prezintă lucrarea realizată pe parcursul semestrului.,proiect,teacher,TMP_PROJ_04,train
+PER_0016,Ziua lui Elena,"Petrecere de ziua lui Elena, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+PER_0036,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0178,Prezentarea lucrării la Analiză matematică,"Prezentarea lucrării în fața grupei, maximum 12 slide-uri.",proiect,teacher,TMP_PROJ_04,train
+ACA_0234,Livrare raport Data Structures,Raportul final al proiectului se trimite pe e-mail cadrului didactic.,proiect,teacher,TMP_PROJ_03,test
+ACA_0298,Demo final AM,Echipele fac demo-ul final al proiectului și răspund la întrebări.,proiect,teacher,TMP_PROJ_08,train
+PER_0025,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+PER_0126,Programare frizer,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+ACA_0030,Lucrare scrisă SDA,"Lucrare scrisă la seminar, cu 5 subiecte.",test,teacher,TMP_TEST_04,test
+ACA_0333,Documentație proiect CN,Documentația descrie arhitectura și modul de utilizare al aplicației.,proiect,teacher,TMP_PROJ_07,train
+OFF_0019,"Sfârșit: Activitate didactică (semestrul II, partea 2)","Ultima zi din activitate didactică (semestrul II, partea 2) pentru toți anii de studiu. Perioada a început pe 03.05.2027.",administrativ,official,PR_TEACH_S2_B,train
+PER_0092,Plata întreținerii,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+PER_0109,Ziua lui Irina,Nu uita să îl suni pe Irina de ziua lui.,personal,student,TMP_PER_01,train
+ACA_0378,Evaluare finală Management,"Evaluare finală cu subiecte teoretice și aplicații, pondere 40% din notă.",examen,teacher,TMP_EXAM_02,train
+ACA_0417,Examen CO,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0427,Examen oral AM,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0434,Evaluare finală MP,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+OFF_0020,Început: Sesiunea de vară (anii I și II),Începe sesiunea de vară (anii I și II) pentru anul I și II. Perioada se încheie pe 26.06.2027.,sesiune,official,PR_SUMMER_SESSION_12,train
+OFF_0022,Început: Sesiunea de vară (anul III),Începe sesiunea de vară (anul III) pentru anul III. Perioada se încheie pe 19.06.2027.,sesiune,official,PR_SUMMER_SESSION_3,test
+PER_0105,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+ACA_0437,Examen sesiune IS,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0448,Oral Aplicații mobile,"Proba orală din materia predată la curs, 6 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0379,Probă scrisă MA,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0415,Modelare statistică - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0438,Probă scrisă Accounting,Proba scrisă cuprinde 3 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0468,Examen oral CO,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+EXT_0141,Competiție sportivă,Meci în campionatul universitar.,extracurricular,student,TMP_EXT_06,test
+PER_0146,Programare frizer,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+EXT_0067,Sesiune online dezvoltare web,"Webinar gratuit despre dezvoltare web, link primit pe e-mail.",extracurricular,student,TMP_EXT_08,train
+EXT_0104,Hackathon studențesc,"Competiție de programare în echipă, tema securitate cibernetică.",extracurricular,student,TMP_EXT_01,train
+ACA_0412,Examen oral IA,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0416,Examen MD,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0418,Optimizare - probă scrisă,Proba scrisă cuprinde 6 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0444,Examen grilă Management,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0456,Evaluarea de semestru la Analiza riscului,"Evaluare de semestru, contează 40% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0490,Examen grilă TJ,Examen tip grilă cu 30 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+EXT_0016,Competiție sportivă,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+ACA_0403,Evaluarea de semestru la Operating Systems,Evaluarea de semestru stabilește nota finală la disciplină.,examen,teacher,TMP_EXAM_04,train
+ACA_0433,Evaluare finală Finanțe,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0465,Evaluare finală VD,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0467,Examen sesiune PW,Examen în sesiune; se intră pe baza carnetului de student.,examen,teacher,TMP_EXAM_07,test
+EXT_0107,Club de lectură,Discuție la club despre design de produs.,extracurricular,student,TMP_EXT_07,train
+PER_0056,Abonament telefon,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+ACA_0404,Examen DM,Examenul final din toată materia semestrului.,examen,teacher,TMP_EXAM_01,train
+ACA_0405,Probă scrisă ME,Proba scrisă cuprinde 4 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0439,Examen final Statistică economică,"Examen scris din întreaga materie, cu 3 subiecte.",examen,teacher,TMP_EXAM_01,train
+ACA_0462,Evaluare finală Finanțe,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0471,Evaluarea de semestru la Inteligență artificială,"Evaluare de semestru, contează 15% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0484,Examen RC,"Examen scris din întreaga materie, cu 5 subiecte.",examen,teacher,TMP_EXAM_01,train
+EXT_0038,Club de lectură,Discuție la club despre antreprenoriat.,extracurricular,student,TMP_EXT_07,train
+PER_0041,Aniversare Andrei,"Petrecere de ziua lui Andrei, trebuie cumpărat un cadou.",personal,student,TMP_PER_01,train
+PER_0101,Programare la service auto,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+PER_0118,Ziua lui Elena,Nu uita să îl suni pe Elena de ziua lui.,personal,student,TMP_PER_01,train
+PER_0141,Antrenament sală,Alergare de 5 km în parc.,personal,student,TMP_PER_04,train
+ACA_0387,Examen oral DM,"Proba orală din materia predată la curs, 2 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+ACA_0413,Examen grilă SM,Examen tip grilă cu 50 de întrebări din toată materia.,examen,teacher,TMP_EXAM_06,train
+ACA_0436,Data mining - probă scrisă,Proba scrisă cuprinde 6 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0466,Macroeconomie - examen în sesiune,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0482,Examen sesiune AIA,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0487,Grilă finală Analiză matematică,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+PER_0087,Programare frizer,"Programare confirmată, de ajuns cu 10 minute mai devreme.",personal,student,TMP_PER_05,train
+ACA_0419,Examen sesiune Probabilități,Examen în sesiune; se intră pe baza carnetului de student.,examen,teacher,TMP_EXAM_07,test
+ACA_0452,Oral Prognoză economică,"Proba orală din materia predată la curs, 4 întrebări pe bilet.",examen,teacher,TMP_EXAM_05,train
+EXT_0049,Workshop dezvoltare web,Atelier pentru studenți despre dezvoltare web.,extracurricular,student,TMP_EXT_02,train
+ACA_0396,Evaluarea de semestru la Contabilitate,Evaluarea de semestru stabilește nota finală la disciplină.,examen,teacher,TMP_EXAM_04,train
+ACA_0445,Operations Research - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0474,Evaluarea de semestru la Accounting,"Evaluare de semestru, contează 20% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0499,Examen final Analiză matematică,"Examen scris din întreaga materie, cu 2 subiecte.",examen,teacher,TMP_EXAM_01,train
+EXT_0118,Hackathon dezvoltare web,"Competiție de programare în echipă, tema dezvoltare web.",extracurricular,student,TMP_EXT_01,train
+ACA_0385,Examen oral MA,Examen oral pe baza biletelor cu întrebări din curs.,examen,teacher,TMP_EXAM_05,train
+ACA_0392,Evaluarea de semestru la Matematici fundamentale pentru IA II,Evaluarea de semestru stabilește nota finală la disciplină.,examen,teacher,TMP_EXAM_04,train
+ACA_0401,Examen sesiune AM,Examen în sesiune; se intră pe baza carnetului de student.,examen,teacher,TMP_EXAM_07,test
+ACA_0432,Evaluarea de semestru la Contabilitate,"Evaluare de semestru, contează 10% din nota finală.",examen,teacher,TMP_EXAM_04,train
+EXT_0017,Voluntariat,Acțiune de voluntariat organizată de liga studenților.,extracurricular,student,TMP_EXT_04,test
+ACA_0386,Grilă finală Probabilități,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0389,Evaluarea de semestru la Serii de timp,"Evaluare de semestru, contează 20% din nota finală.",examen,teacher,TMP_EXAM_04,train
+ACA_0393,Grilă finală Analiză matematică,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0479,Probă scrisă MA,Proba scrisă cuprinde 5 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+OFF_0023,Sfârșit: Sesiunea de vară (anul III),Ultima zi din sesiunea de vară (anul III) pentru anul III. Perioada a început pe 07.06.2027.,sesiune,official,PR_SUMMER_SESSION_3,test
+PER_0058,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+OFF_0043,Zi liberă: A doua zi de Rusalii,A doua zi de Rusalii este zi liberă conform graficului didactic. Nu se desfășoară activități didactice.,vacanta,official,OFF_0043,train
+PER_0012,Cumpărături săptămânale,Cumpărături pentru camera de cămin.,personal,student,TMP_PER_06,train
+PER_0128,Alergare în parc,"Antrenament de forță la sală, cu un prieten.",personal,student,TMP_PER_04,train
+ACA_0382,Examen OS,"Examen scris din întreaga materie, cu 4 subiecte.",examen,teacher,TMP_EXAM_01,train
+OFF_0024,Început: Prima sesiune de reprogramare (anul III),Începe prima sesiune de reprogramare (anul III) pentru anul III. Perioada se încheie pe 30.06.2027.,sesiune,official,PR_RESCHED_1_3,train
+PER_0007,Cină cu Maria,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+ACA_0450,Structuri de date și algoritmi: evaluare finală,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+ACA_0485,Probă scrisă SI,Proba scrisă cuprinde 5 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+EXT_0048,Turneu de fotbal,Turneu sportiv între facultăți.,extracurricular,student,TMP_EXT_06,test
+ACA_0431,Examen sesiune RC,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+ACA_0455,Grilă finală Computer Networks,Grila finală se dă pe platforma de e-learning și acoperă tot cursul.,examen,teacher,TMP_EXAM_06,train
+ACA_0480,Data Structures - examen în sesiune,Examen în sesiune; se intră pe baza carnetului de student.,examen,teacher,TMP_EXAM_07,test
+ACA_0496,Evaluarea de semestru la Macroeconomics,"Evaluare de semestru, contează 20% din nota finală.",examen,teacher,TMP_EXAM_04,train
+PER_0050,Reînnoire abonament transport,Se reînnoiește abonamentul lunar.,personal,student,TMP_PER_08,train
+ACA_0429,Contabilitate - probă scrisă,"Probă scrisă din toată materia, fără materiale ajutătoare.",examen,teacher,TMP_EXAM_03,train
+ACA_0430,Examen sesiune Optimizare,"Examenul din sesiune, programat pentru toată seria.",examen,teacher,TMP_EXAM_07,test
+EXT_0019,Workshop robotică,Atelier pentru studenți despre robotică.,extracurricular,student,TMP_EXT_02,train
+EXT_0050,Târg de internship-uri,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+EXT_0109,Conferința de dezvoltare web,Conferință cu invitați din industrie despre dezvoltare web.,extracurricular,student,TMP_EXT_03,train
+ACA_0388,Probă scrisă SD,Proba scrisă cuprinde 2 subiecte din întreaga materie.,examen,teacher,TMP_EXAM_03,train
+ACA_0408,Web Programming: evaluare finală,Evaluarea finală din toate capitolele cursului.,examen,teacher,TMP_EXAM_02,train
+OFF_0021,Sfârșit: Sesiunea de vară (anii I și II),Ultima zi din sesiunea de vară (anii I și II) pentru anul I și II. Perioada a început pe 07.06.2027.,sesiune,official,PR_SUMMER_SESSION_12,train
+PER_0082,Ieșire cu prietenii,Ieșire în oraș cu colegii de cameră.,personal,student,TMP_PER_07,train
+PER_0080,Plată chirie,Se plătește întreținerea pentru luna curentă.,personal,student,TMP_PER_02,test
+PER_0131,Abonament telefon,"Expiră abonamentul de transport, de reînnoit la ghișeu.",personal,student,TMP_PER_08,train
+PER_0135,Plată chirie,Termen pentru plata chiriei la proprietar.,personal,student,TMP_PER_02,test
+PER_0047,Plecare acasă,Plec acasă la părinți pentru câteva zile.,personal,student,TMP_PER_03,test
+EXT_0086,Hackathon studențesc,"Hackathon de 48 de ore pe tema securitate cibernetică, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+EXT_0092,Hackathon studențesc,"Competiție de programare în echipă, tema securitate cibernetică.",extracurricular,student,TMP_EXT_01,train
+EXT_0147,Atelier practic de securitate cibernetică,"Workshop practic despre securitate cibernetică, cu înscriere online.",extracurricular,student,TMP_EXT_02,train
+OFF_0025,Sfârșit: Prima sesiune de reprogramare (anul III),Ultima zi din prima sesiune de reprogramare (anul III) pentru anul III. Perioada a început pe 22.06.2027.,sesiune,official,PR_RESCHED_1_3,train
+EXT_0075,Club de lectură,Discuție la club despre dezvoltare web.,extracurricular,student,TMP_EXT_07,train
+PER_0030,Cumpărături săptămânale,Lista de cumpărături pentru toată săptămâna.,personal,student,TMP_PER_06,train
+EXT_0063,Conferința de inteligență artificială,Conferință cu invitați din industrie despre inteligență artificială.,extracurricular,student,TMP_EXT_03,train
+EXT_0084,Târg de cariere,Târg cu firme care oferă stagii de practică.,extracurricular,student,TMP_EXT_05,train
+OFF_0026,Început: Sesiunea de reprogramare (anii I și II),Începe sesiunea de reprogramare (anii I și II) pentru anul I și II. Perioada se încheie pe 11.07.2027.,sesiune,official,PR_RESCHED_12,train
+OFF_0028,Început: A doua sesiune de reprogramare (anul III),Începe a doua sesiune de reprogramare (anul III) pentru anul III. Perioada se încheie pe 09.07.2027.,sesiune,official,PR_RESCHED_2_3,train
+PER_0004,Alergare în parc,Alergare de 3 km în parc.,personal,student,TMP_PER_04,train
+OFF_0029,Sfârșit: A doua sesiune de reprogramare (anul III),Ultima zi din a doua sesiune de reprogramare (anul III) pentru anul III. Perioada a început pe 05.07.2027.,sesiune,official,PR_RESCHED_2_3,train
+PER_0066,Programare la service auto,"Am programare, de verificat adresa.",personal,student,TMP_PER_05,train
+OFF_0027,Sfârșit: Sesiunea de reprogramare (anii I și II),Ultima zi din sesiunea de reprogramare (anii I și II) pentru anul I și II. Perioada a început pe 05.07.2027.,sesiune,official,PR_RESCHED_12,train
+EXT_0025,Conferința de antreprenoriat,Conferință cu invitați din industrie despre antreprenoriat.,extracurricular,student,TMP_EXT_03,train
+EXT_0028,Hackathon design de produs,"Hackathon de 48 de ore pe tema design de produs, echipe de câte 4.",extracurricular,student,TMP_EXT_01,train
+OFF_0032,Început: Vacanța de vară (anii I și II),Începe vacanța de vară (anii I și II) pentru anul I și II. Perioada se încheie pe 24.09.2027.,vacanta,official,PR_SUMMER,train
+EXT_0041,Conferință studențească,Conferință cu invitați din industrie despre antreprenoriat.,extracurricular,student,TMP_EXT_03,train
+EXT_0132,Atelier practic de analiza datelor,Atelier pentru studenți despre analiza datelor.,extracurricular,student,TMP_EXT_02,train
+OFF_0030,Început: Susținerea examenului de licență,Începe susținerea examenului de licență pentru anul III. Perioada se încheie pe 16.07.2027.,examen,official,PR_LICENTA,test
+EXT_0101,Workshop inteligență artificială,Atelier pentru studenți despre inteligență artificială.,extracurricular,student,TMP_EXT_02,train
+EXT_0116,Hackathon studențesc,"Competiție de programare în echipă, tema inteligență artificială.",extracurricular,student,TMP_EXT_01,train
+OFF_0031,Sfârșit: Susținerea examenului de licență,Ultima zi din susținerea examenului de licență pentru anul III. Perioada a început pe 14.07.2027.,examen,official,PR_LICENTA,test
+OFF_0033,Sfârșit: Vacanța de vară (anii I și II),Ultima zi din vacanța de vară (anii I și II) pentru anul I și II. Perioada a început pe 12.07.2027.,vacanta,official,PR_SUMMER,train

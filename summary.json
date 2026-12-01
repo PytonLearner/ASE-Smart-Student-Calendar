@@ -1,0 +1,28 @@
+{
+  "k_elbow": 4,
+  "k_silhouette": 6,
+  "k_final": 6,
+  "cluster_sizes": {
+    "0": 536,
+    "1": 4272,
+    "2": 149,
+    "3": 592,
+    "4": 1007,
+    "5": 152
+  },
+  "labels": {
+    "0": "încărcare redusă, dominată de examene",
+    "1": "săptămână fără sarcini",
+    "2": "încărcare redusă, dominată de activități extracurriculare",
+    "3": "încărcare redusă, dominată de teste",
+    "4": "încărcare redusă, dominată de proiecte",
+    "5": "încărcare redusă, dominată de termene administrative"
+  },
+  "baseline_group_sizes": {
+    "redusa": 6106,
+    "moderata": 580,
+    "ridicata": 22
+  },
+  "n_observations": 6708,
+  "zero_weeks_share": 0.6369
+}

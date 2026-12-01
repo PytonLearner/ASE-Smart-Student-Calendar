@@ -1,0 +1,3 @@
+init,inertia_mean,inertia_std,silhouette_mean,n_iter_mean,time_ms_mean
+k-means++,12935.506,1383.2259,0.8456,3.2333,2.7611
+random,22693.2125,3602.1483,0.7144,4.9333,2.3319

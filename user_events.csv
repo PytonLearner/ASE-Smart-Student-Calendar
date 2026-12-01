@@ -1,0 +1,2 @@
+event_id,title,description,category,subject_id,date,source,created_by,is_synthetic,period_id,boundary,template_id,source_ref
+PER_0151,test marti mate,test marti mate,personal,,2026-12-01,student,ST_0001,False,,,,aplicație

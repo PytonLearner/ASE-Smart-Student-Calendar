@@ -1,0 +1,4 @@
+method,groups,silhouette,wcss
+baseline praguri (3 grupuri),3,0.6087,44345.12
+K-means++ k=3,3,0.676,30321.46
+K-means++ k=6,6,0.8575,12454.48
